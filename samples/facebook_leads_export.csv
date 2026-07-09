@@ -1,0 +1,6 @@
+full_name,email_address,phone_number,city_name,ad_campaign,lead_time
+Ananya Rao,ananya.rao@example.com,+91 9812345670,Bangalore,sarjapur_plots,2026-06-01 10:15:00
+Vikram Shah,,9823456781,Mumbai,eden_park,2026-06-01 11:02:00
+Meera Iyer,meera.iyer@example.com;meera.alt@example.com,9834567892,Pune,meridian_tower,2026-06-02 09:30:00
+,noemail_nomobile@nowhere,,Delhi,varah_swamy,2026-06-02 12:00:00
+Karan Mehta,karan.mehta@example.com,9845678903 / 9845678904,Hyderabad,leads_on_demand,2026-06-03 14:45:00
